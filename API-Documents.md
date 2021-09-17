@@ -1,7 +1,5 @@
 # API 요약
 
----
-
 ### 트래픽 요약
 
 - GET `/api/v1/traffics/summaries : 트래픽 요약에 대해서 보여준다.
@@ -32,8 +30,6 @@
 - GET `/api/v1/complaints` : 나의 모든 피해 신고서 확인하기
 - GET `/api/v1/complaints/{id}` : 특정 피해 신고서 확인하기
 - POST `/api/v1/complaints` : 피해 신고서 등록하기
-
-# API 세부
 
 ---
 

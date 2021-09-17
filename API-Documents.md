@@ -10,9 +10,9 @@
 ### 로그인 & 회원가입
 
 - **POST** `/api/v1/authenticate` : 로그인을 수행한다.
-- **POST** `/api/v1/authenticate/password` : 임의 비밀번호를 생성해 메일로 보낸다.
 - **POST** `/api/v1/authenticate/email` : 인증 메일을 보낸다.
 - **POST** `/api/v1/authenticate/email/codes` : 이메일 인증 번호를 비교한다.
+- **POST** `/api/v1/authenticate/password` : 임의 비밀번호를 생성해 메일로 보낸다.
 
 ### 트래픽 요약
 
@@ -54,8 +54,12 @@ Content-Type: application/json;charset=UTF-8
 #### Response - 정상
 
 ```json
-HTTP/1.1 204 No Content
+HTTP/1.1 201 Created
 Content-Type: application/json;charset=UTF-8
+{
+  "email": "maplecheater@gmail.com",
+  "nickname": "히어로123"
+}
 ```
 
 #### Response - 실패
@@ -65,5 +69,154 @@ HTTP/1.1 400 Bad Request
 Content-Type: application/json;charset=UTF-8
 {
   "message": "400 Bad Request"
+}
+```
+
+# 로그인 & 회원가입
+
+### 인증 메일 보내기
+
+> 인증 메일을 Body 에 있는 email로 보낸다.
+
+#### Request
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+{
+  "email": "maplecheater0@gmail.com"
+}
+```
+
+#### Response - 정상
+
+```json
+HTTP/1.1 204 No Content
+Content-Type: application/json;charset=UTF-8
+```
+
+---
+
+### 인증 코드 비교하기
+
+> 이메일로 보낸 인증 코드와 사용자가 입력한 인증 코드를 비교한다.  
+> 인증 코드가 다르다면 400 Bad Request를 반환한다.
+
+#### Request
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+{
+  "email": "maplecheater0@gmail.com",
+  "code": "A237BD"
+}
+```
+
+#### Response - 정상
+
+```json
+HTTP/1.1 204 No Content
+```
+
+#### Response - 실패
+
+```json
+HTTP/1.1 400 Bad Request
+Content-Type: application/json;charset=UTF-8
+{
+  "message": "인증 코드가 맞지 않습니다."
+}
+```
+
+---
+
+### 로그인
+
+> 로그인을 수행한다.
+
+#### Request
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+{
+  "email": "maplecheater0@gmail.com",
+  "password": "@fhoi1239!23a",
+}
+```
+
+#### Response - 정상
+
+```json
+HTTP/1.1 204 No Content
+```
+
+#### Response - 실패
+
+```json
+HTTP/1.1 400 Bad Request
+Content-Type: application/json;charset=UTF-8
+{
+  "message": "로그인 정보가 일치하지 않습니다."
+}
+```
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+---
+
+### 제목
+
+> 설명을 쓴다.  
+> Line 을 띄고싶을 떄는 스페이스 두번을 붙힌다.
+
+#### Request
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+{
+  "": ""
+}
+```
+
+#### Response - 정상
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+{
+  "": ""
+}
+```
+
+#### Response - 실패
+
+```json
+HTTP/1.1 400 Bad Request
+Content-Type: application/json;charset=UTF-8
+{
+  "": ""
 }
 ```

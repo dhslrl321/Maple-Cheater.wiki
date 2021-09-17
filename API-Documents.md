@@ -1,9 +1,5 @@
 # API 요약
 
-### 트래픽 요약
-
-- GET `/api/v1/traffics/summaries : 트래픽 요약에 대해서 보여준다.
-
 ### 회원
 
 - POST `/api/v1/users` : 회원을 추가한다.
@@ -19,6 +15,10 @@
 - POST `/api/v1/authenticate/email` : 인증 메일을 보낸다.
 - POST `/api/v1/authenticate/email/codes` : 이메일 인증 번호를 비교한다.
 
+### 트래픽 요약
+
+- GET `/api/v1/traffics/summaries : 트래픽 요약에 대해서 보여준다.
+
 ### 치터
 
 - GET `/api/v1/cheaters/nicknames` : 캐릭터 이름으로 치터를 검색한다.
@@ -33,6 +33,9 @@
 
 ---
 
-# 트래픽 요약
+# 회원
 
-트래픽을 요약한다.
+### 회원 추가하기
+
+> 이메일, 비밀번호, 닉네임을 받아서 회원을 추가한다.
+> 회원을 추가할 때는 

@@ -62,6 +62,61 @@ Content-Type: application/json;charset=UTF-8
 }
 ```
 
+---
+
+### 비밀번호 변경
+
+> 기존의 비밀번호와 새로운 비밀번호를 받아 기존의 비밀번호를 검증하고 새로운 비밀번호로 갱신한다.
+
+#### Request
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+{
+  "prevPassword": "@fhoi1239!23a",
+  "newPassword": "newP123"
+}
+```
+
+#### Response - 성공
+
+```json
+HTTP/1.1 204 No Content
+```
+
+#### Response - 실패
+
+```json
+HTTP/1.1 400 Bad Request
+Content-Type: application/json;charset=UTF-8
+{
+  "message": "400 Bad Request"
+}
+```
+
+---
+
+### 닉네임 변경
+
+> 닉네임을 변경한다.
+
+#### Request
+
+```json
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+{
+  "nickname": "히히히"
+}
+```
+
+#### Response - 성공
+
+```json
+HTTP/1.1 204 No Content
+```
+
 #### Response - 실패
 
 ```json

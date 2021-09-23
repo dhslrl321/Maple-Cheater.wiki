@@ -2,17 +2,18 @@
 
 ### 회원
 
-- **POST** `/api/v1/users` : 회원을 추가한다.
-- **PATCH** `/api/v1/users/password` : 비밀번호를 수정한다.
-- **PATCH** `/api/v1/users/nickname` : 닉네임을 수정한다.
-- **DELETE** `/api/v1/users` : 회원을 탈퇴시킨다.
+- [x] **POST** `/api/v1/users` : 회원을 추가한다.
+- [x] **PATCH** `/api/v1/users/password` : 비밀번호를 수정한다.
+- [x] **PATCH** `/api/v1/users/nickname` : 닉네임을 수정한다.
+- [x] **DELETE** `/api/v1/users` : 회원을 탈퇴시킨다.
+- [x] **GET** `/api/v1/users/exists/{email}` : 이메일이 존재하는지 검색한다.
 
 ### 로그인 & 회원가입
 
-- **POST** `/api/v1/authenticate` : 로그인을 수행한다.
-- **POST** `/api/v1/authenticate/email` : 인증 메일을 보낸다.
-- **POST** `/api/v1/authenticate/email/codes` : 이메일 인증 번호를 비교한다.
-- **POST** `/api/v1/authenticate/password` : 임의 비밀번호를 생성해 메일로 보낸다.
+- [x] **POST** `/api/v1/authenticate` : 로그인을 수행한다.
+- [x] **GET** `/api/v1/authenticate/{email}` : 인증 메일을 보낸다.
+- [x] **GET** `/api/v1/authenticate/{email}/{code}` : 이메일 인증 번호를 비교한다.
+- [x] **POST** `/api/v1/authenticate/password/{email}` : 임시 비밀번호를 생성해 메일로 보낸다.
 
 ### 트래픽 요약
 
@@ -42,7 +43,7 @@
 #### Request
 
 ```json
-HTTP/1.1 200 OK
+HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
   "email": "maplecheater0@gmail.com",
@@ -74,7 +75,7 @@ Content-Type: application/json;charset=UTF-8
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=UTF-8
 {
-  "prevPassword": "@fhoi1239!23a",
+  "oldPassword": "@fhoi1239!23a",
   "newPassword": "newP123"
 }
 ```
@@ -193,7 +194,7 @@ Content-Type: application/json;charset=UTF-8
 #### Request
 
 ```json
-HTTP/1.1 200 OK
+HTTP/1.1
 Content-Type: application/json;charset=UTF-8
 {
   "email": "maplecheater0@gmail.com",
@@ -204,7 +205,10 @@ Content-Type: application/json;charset=UTF-8
 #### Response - 정상
 
 ```json
-HTTP/1.1 204 No Content
+HTTP/1.1 200 OK
+{
+    "accessToken": "eyJhbGciOiJIUzI1NiJ9.eyJ1c2VySWQiOjEsImV4cCI6MTYzMzQ0ODY3Nn0.F47kSEhKBTqP1qsi1_kBsgnttQDsymGscuKxuypqwfw"
+}
 ```
 
 #### Response - 실패

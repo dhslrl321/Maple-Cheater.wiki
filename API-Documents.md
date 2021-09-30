@@ -22,7 +22,7 @@
 
 ### 치터
 
-- **GET** `/api/v1/cheaters/nicknames` : 캐릭터 이름으로 치터를 검색한다.
+- [x] **GET** `/api/v1/cheaters/nicknames` : 캐릭터 이름으로 치터를 검색한다.
 
 ### 리포트
 

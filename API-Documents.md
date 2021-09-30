@@ -25,11 +25,11 @@
 ### 치터
 
 - [x] **GET** `/api/v1/cheaters/nicknames` : 캐릭터 이름으로 치터를 검색한다.
-- [ ] **POST** `/api/v1/cheaters` : 치터를 등록한다.
+- [x] **POST** `/api/v1/cheaters` : 치터를 등록한다. **(관리자)**
 
 ### 리포트
 
-- **GET** `/api/v1/reports` : 모든 피해 신고서를 확인한다
-- **POST** `/api/v1/reports` : 피해 신고서 등록하기 (관리자)
-- **GET** `/api/v1/reports/{id}` : 특정 피해신고서 확인 (관리자)
-- **PATCH** `/api/v1/reports/{id}` : 특정 피해신고서 확인 (관리자)
+- **POST** `/api/v1/reports` : 피해 신고서 등록하기 
+- **GET** `/api/v1/reports` : 모든 피해 신고서를 확인한다 **(관리자)**
+- **GET** `/api/v1/reports/{id}` : 특정 피해신고서 확인 **(관리자)**
+- **PATCH** `/api/v1/reports/{id}` : 특정 피해신고서 확인 **(관리자)**

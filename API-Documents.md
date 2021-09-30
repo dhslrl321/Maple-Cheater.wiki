@@ -7,6 +7,8 @@
 - [x] **PATCH** `/api/v1/users/{id}/nickname` : 닉네임을 수정한다.
 - [x] **DELETE** `/api/v1/users/{id}` : 회원을 탈퇴시킨다.
 - [x] **GET** `/api/v1/users/exists/{email}` : 이메일이 존재하는지 검색한다.
+- [ ] **GET** `/api/v1/users/{id}/reports` : 내가 신고한 모든 신고 목록을 확인한다
+- [ ] **GET** `/api/v1/users/{id}/reports/{id}` :  내가 신고한 모든 신고 목록을 확인한다
 
 ### 로그인 & 회원가입
 
@@ -23,16 +25,11 @@
 ### 치터
 
 - [x] **GET** `/api/v1/cheaters/nicknames` : 캐릭터 이름으로 치터를 검색한다.
+- [ ] **POST** `/api/v1/cheaters` : 치터를 등록한다.
 
 ### 리포트
 
-- **POST** `/api/v1/reports` : 피해 신고서 등록하기
-- **GET** `/api/v1/reports/{userId}` : 내가 신고한 목록을 확인한다.
-- **GET** `/api/v1/reports/{userId}/{reportId}` : 내가 신고한 특정 신고를 확인한다.
-
-### 관리자
-
-- **POST** `/api/v1/admins/services/reports` : 특정 신고를 등록한다.
-- **GET** `/api/v1/admins/services/reports` : 모든 피해 신고서를 확인한다.
-- **GET** `/api/v1/admins/services/reports/{id}` : 특정 신고 정보를 확인한다.
-- **GET** `/api/v1/admins/services/reports/reject/{id}` : 특정 신고를 거부한다.
+- **GET** `/api/v1/reports` : 모든 피해 신고서를 확인한다
+- **POST** `/api/v1/reports` : 피해 신고서 등록하기 (관리자)
+- **GET** `/api/v1/reports/{id}` : 특정 피해신고서 확인 (관리자)
+- **PATCH** `/api/v1/reports/{id}` : 특정 피해신고서 확인 (관리자)

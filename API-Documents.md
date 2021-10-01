@@ -7,8 +7,8 @@
 - [x] **PATCH** `/api/v1/users/{id}/nickname` : 닉네임을 수정한다.
 - [x] **DELETE** `/api/v1/users/{id}` : 회원을 탈퇴시킨다.
 - [x] **GET** `/api/v1/users/exists/{email}` : 이메일이 존재하는지 검색한다.
-- [ ] **GET** `/api/v1/users/{id}/reports` : 내가 신고한 모든 신고 목록을 확인한다
-- [ ] **GET** `/api/v1/users/{id}/reports/{id}` :  내가 신고한 모든 신고 목록을 확인한다
+- [x] **GET** `/api/v1/users/{id}/reports` : 내가 신고한 모든 신고 목록을 확인한다
+- [x] **GET** `/api/v1/users/{id}/reports/{id}` :  내가 신고한 모든 신고 목록을 확인한다
 
 ### 로그인 & 회원가입
 

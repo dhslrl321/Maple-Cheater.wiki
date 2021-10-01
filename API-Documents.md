@@ -32,4 +32,4 @@
 - [x] **POST** `/api/v1/reports` : 피해 신고서 등록하기 
 - [x] **GET** `/api/v1/reports` : 모든 피해 신고서를 확인한다 **(관리자)**
 - [x] **GET** `/api/v1/reports/{id}` : 특정 피해신고서 확인 **(관리자)**
-- [ ] **PATCH** `/api/v1/reports/{id}` : 특정 피해신고서 확인 **(관리자)**
+- [x] **PATCH** `/api/v1/reports/{id}` : 특정 피해신고서 확인 **(관리자)**

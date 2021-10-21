@@ -1,3 +1,3 @@
 # Schema
 
-- 곧 올라올 예정
+![erd](https://github.com/dhslrl321/Maple-Cheater/blob/master/images/erd.png)
